@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>@Parbindersran Apps — All iOS, iPadOS &amp; Android Releases</title>
+  <meta name="description" content="Official central directory of all current and future iOS, iPadOS, and Android apps by Parbinder Singh Sran (@Parbindersran)." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #0ea5e9;
+      --green: #10b981;
+      --amber: #f59e0b;
+    }
+    body.oled {
+      --bg: #000000;
+      --card: rgba(14, 16, 21, 0.94);
+      --border: rgba(255, 255, 255, 0.09);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 15% -10%, rgba(14, 165, 233, 0.24), transparent 60%),
+        radial-gradient(700px 450px at 85% 0%, rgba(16, 185, 129, 0.18), transparent 55%),
+        var(--bg);
+      line-height: 1.55;
+      transition: background 0.2s ease;
+    }
+    body.oled { background: #000000; }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 36px 20px 72px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 14px; flex-wrap: wrap; margin-bottom: 28px;
+    }
+    .topbar a, .theme-btn {
+      color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500;
+      background: none; border: none; cursor: pointer; font-family: inherit; padding: 0;
+    }
+    .topbar a:hover, .theme-btn:hover { color: var(--text); }
+    .hero {
+      background: var(--card); border: 1px solid var(--border); border-radius: 26px;
+      padding: 28px 30px; backdrop-filter: blur(18px);
+    }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 34px); letter-spacing: -0.02em; }
+    .hero p { margin: 0 0 18px; color: var(--muted); font-size: 15px; max-width: 720px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px;
+      border-radius: 13px; font-weight: 600; font-size: 13.5px; text-decoration: none;
+      cursor: pointer; border: 1px solid var(--border); transition: transform 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, #0ea5e9, #0284c7); color: #fff; border-color: transparent; }
+    .btn-secondary { background: rgba(255,255,255,0.08); color: var(--text); }
+    .btn-star { background: linear-gradient(135deg, #f59e0b, #d97706); color: #090d16; border-color: transparent; }
+    .source-box {
+      margin-top: 16px; background: rgba(0, 0, 0, 0.36); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px; color: #e2e8f0; word-break: break-all;
+    }
+    .apps-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px; margin-top: 24px;
+    }
+    .app-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 24px;
+      padding: 24px; display: flex; flex-direction: column; gap: 14px;
+    }
+    .app-head { display: flex; align-items: center; gap: 14px; }
+    .app-head img {
+      width: 68px; height: 68px; border-radius: 18px; flex-shrink: 0;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+    .app-head h2 { margin: 0; font-size: 20px; }
+    .app-head p { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; }
+    .badge {
+      padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: rgba(255,255,255,0.07); border: 1px solid var(--border);
+    }
+    .badge.blue { background: rgba(14,165,233,0.16); border-color: rgba(56,189,248,0.35); color: #bae6fd; }
+    .badge.green { background: rgba(16,185,129,0.16); border-color: rgba(52,211,153,0.35); color: #a7f3d0; }
+    .badge.amber { background: rgba(245,158,11,0.16); border-color: rgba(251,191,36,0.35); color: #fde68a; }
+    .app-card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13.5px; }
+    .app-card li { margin-bottom: 4px; }
+    .app-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+    .future-card {
+      margin-top: 22px; background: var(--card); border: 1px dashed var(--border);
+      border-radius: 22px; padding: 22px 24px;
+    }
+    .future-card h3 { margin: 0 0 6px; font-size: 17px; }
+    .future-card p { margin: 0; color: var(--muted); font-size: 13.5px; }
+    footer { margin-top: 36px; text-align: center; color: var(--muted); font-size: 13px; }
+    footer a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="https://github.com/Parbindersran">← @Parbindersran GitHub Profile</a>
+      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;">
+        <button class="theme-btn" id="oledToggle" onclick="toggleOled()">◐ OLED Black: Off</button>
+        <a href="https://github.com/Parbindersran/Apps">GitHub Hub Repo ↗</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h1>Parbinder Singh Sran — Apps Directory</h1>
+      <p>One central showcase for every current and future iOS, iPadOS &amp; Android app built with zero ads, zero tracking, and 100% on-device privacy. Tap any app below to open its full App Page &amp; downloads.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="altstore://source?url=https://raw.githubusercontent.com/Parbindersran/Apps/main/apps.json">⚡ Add All Apps to AltStore / SideStore</a>
+        <button class="btn btn-secondary" type="button" onclick="copyFeed()">Copy Unified Source URL</button>
+        <a class="btn btn-star" href="https://github.com/Parbindersran/Apps/stargazers" target="_blank" rel="noopener">⭐ Star Hub Repo</a>
+      </div>
+      <div class="source-box" id="feedUrl">https://raw.githubusercontent.com/Parbindersran/Apps/main/apps.json</div>
+      <span id="copyMsg" style="font-size:12.5px;color:#6ee7b7;"></span>
+    </section>
+
+    <section class="apps-grid" id="appsGrid"></section>
+
+    <section class="future-card">
+      <h3>🔮 Future Apps &amp; Platform Expansions</h3>
+      <p>Upcoming builds — including <strong>DownMergr Pro for Android (.apk)</strong> and new privacy-first utilities — will automatically appear on this page and inside the unified AltStore/SideStore feed above.</p>
+    </section>
+
+    <footer>
+      Built &amp; maintained by <a href="https://github.com/Parbindersran">Parbinder Singh Sran (@Parbindersran)</a> · 100% On-Device Privacy
+    </footer>
+  </div>
+
+  <script>
+    function toggleOled() {
+      const on = document.body.classList.toggle('oled');
+      document.getElementById('oledToggle').textContent = on ? '◐ OLED Black: On' : '◐ OLED Black: Off';
+    }
+    function copyFeed() {
+      navigator.clipboard.writeText(document.getElementById('feedUrl').textContent.trim()).then(() => {
+        document.getElementById('copyMsg').textContent = 'Copied unified apps.json URL!';
+        setTimeout(() => { document.getElementById('copyMsg').textContent = ''; }, 2000);
+      });
+    }
+
+    const fallbackCatalog = {
+      apps: [
+        {
+          id: 'downmergr-pro',
+          name: 'DownMergr Pro',
+          tagline: 'Dual-Route Wi-Fi + Cellular Boost Downloader, Background Media & .m3u8 Merger, BitTorrent, Shield Browser & 5-Style Media Player',
+          iconURL: 'https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png',
+          portalURL: 'https://parbindersran.github.io/DownMergrPro-Releases/',
+          feedbackURL: 'https://parbindersran.github.io/DownMergrPro-Releases/feedback.html',
+          repo: 'Parbindersran/DownMergrPro-Releases',
+          platforms: [
+            { name: 'iOS / iPadOS', version: 'v1.0.1', status: 'Released (.ipa)' },
+            { name: 'Android', version: 'Phase 2', status: 'Planned (.apk)' }
+          ],
+          highlights: [
+            'Wi-Fi + Cellular Boost speed merging (8-256 threads) + Unlimited MB toggle',
+            'True Background Media & .m3u8 / DASH downloading + MP4 merging',
+            'Floating Liquid Glass + pure #000000 OLED Black UI, 8 Icons, 5 Music Styles & Video HUD'
+          ]
+        },
+        {
+          id: 'netflow',
+          name: 'NetFlow',
+          tagline: 'Live Internet Speed Monitor, Status Bar & Dynamic Island Indicator, Floating Overlay Pill & On-Device Data Usage Tracker',
+          iconURL: 'https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/app-icon.png',
+          portalURL: 'https://parbindersran.github.io/NetFlow-Releases/',
+          feedbackURL: 'https://parbindersran.github.io/NetFlow-Releases/feedback.html',
+          repo: 'Parbindersran/NetFlow-Releases',
+          platforms: [
+            { name: 'iOS / iPadOS', version: 'v1.0.0', status: 'Released (.ipa)' },
+            { name: 'Android', version: 'v1.0.0', status: 'Released (.apk)' }
+          ],
+          highlights: [
+            'Live Download/Upload speed on Home, Dynamic Island, Widgets & Status Bar',
+            'Floating PiP Speed Pill (iOS) / Overlay Pill (Android) with custom themes',
+            'Wi-Fi vs Mobile Scorecard, 7 graph styles, 10 languages & 100% on-device logs'
+          ]
+        }
+      ]
+    };
+
+    async function renderApps() {
+      let catalog = fallbackCatalog;
+      try {
+        const res = await fetch('./catalog.json', { cache: 'no-cache' });
+        if (res.ok) catalog = await res.json();
+      } catch (_) {}
+
+      const grid = document.getElementById('appsGrid');
+      grid.innerHTML = catalog.apps.map(app => {
+        const platBadges = app.platforms.map(p =>
+          `<span class="badge ${p.name.includes('Android') ? 'green' : 'blue'}">${p.name}: ${p.version}</span>`
+        ).join('');
+        const bullets = app.highlights.map(h => `<li>${h}</li>`).join('');
+        return `
+          <article class="app-card">
+            <div class="app-head">
+              <img src="${app.iconURL}" alt="${app.name} Icon" />
+              <div>
+                <h2>${app.name}</h2>
+                <p>${app.tagline}</p>
+              </div>
+            </div>
+            <div class="badges">
+              ${platBadges}
+              <span class="badge" data-dl-repo="${app.repo}">Downloads</span>
+              <span class="badge amber" data-star-repo="${app.repo}">★ Stars</span>
+            </div>
+            <ul>${bullets}</ul>
+            <div class="app-links">
+              <a class="btn btn-primary" href="${app.portalURL}">🌐 Open App Page &amp; Downloads</a>
+              <a class="btn btn-secondary" href="${app.feedbackURL}">💬 Feedback</a>
+              <a class="btn btn-secondary" href="https://github.com/${app.repo}/stargazers" target="_blank" rel="noopener">⭐ Star</a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      for (const app of catalog.apps) {
+        try {
+          const [relRes, repoRes] = await Promise.all([
+            fetch(`https://api.github.com/repos/${app.repo}/releases`),
+            fetch(`https://api.github.com/repos/${app.repo}`)
+          ]);
+          if (relRes.ok) {
+            const rels = await relRes.json();
+            const total = rels.reduce((acc, r) => acc + (r.assets || []).reduce((a2, a) => a2 + (a.download_count || 0), 0), 0);
+            const el = document.querySelector(`[data-dl-repo="${app.repo}"]`);
+            if (el) el.textContent = `${total.toLocaleString()} downloads`;
+          }
+          if (repoRes.ok) {
+            const info = await repoRes.json();
+            const el = document.querySelector(`[data-star-repo="${app.repo}"]`);
+            if (el && typeof info.stargazers_count === 'number') el.textContent = `★ ${info.stargazers_count} Stars`;
+          }
+        } catch (_) {}
+      }
+    }
+    renderApps();
+  </script>
+</body>
+</html>
