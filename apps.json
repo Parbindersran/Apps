@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.1",
+          "date": "2026-12-14",
+          "localizedDescription": "v1.1.1: Simultaneous Wi-Fi + Cellular Boost chunk merging, live Wi-Fi <-> Mobile speed separation & bidirectional failover, standard sideload hardening (no TrollStore needed), Swift 6 cover-art playback crash fix, and full-screen Liquid Glass Audio Player (style selected in Settings).",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.1.1/DownMergrPro-v1.1.1.ipa",
+          "size": 18448057,
+          "sha256": "981f03510c80e10866559fba03cf6405264fa1fd1e15e6133dcf6c034be475e7",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.0",
           "date": "2026-12-14",
           "localizedDescription": "v1.1.0: Liquid Glass Add Download (Rename + Threads + per-job Mobile MB Cap), Wi-Fi vs Mobile isolation, persistent queue & checkpoints across restarts, Transfer Inspector, Progress bar fixes, Welcome/What's New onboarding, Album Art & Playlists/Queue/Metadata Editor, Lock Screen scrubbing, Browser Pop-up Shield + Bookmarks + History, Swipe-to-Pin/Off Mini-Player, & Searchable Settings.",
