@@ -8,11 +8,15 @@
     <a href="https://github.com/Parbindersran/Apps/stargazers">
       <img src="https://img.shields.io/github/stars/Parbindersran/Apps?style=for-the-badge&color=F59E0B&label=Hub%20Stars" alt="Hub Stars" />
     </a>
+    <a href="https://github.com/sponsors/Parbindersran">
+      <img src="https://img.shields.io/badge/Sponsor-%E2%99%A5%20GitHub%20Sponsors-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
+    </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-10B981?style=for-the-badge" alt="100% On-Device" />
   </p>
   <p>
     <a href="https://parbindersran.github.io/Apps/"><strong>🌐 Browse All Apps Portal</strong></a> ·
     <a href="https://raw.githubusercontent.com/Parbindersran/Apps/main/apps.json"><strong>⚡ Unified AltStore / SideStore JSON</strong></a> ·
+    <a href="https://github.com/sponsors/Parbindersran"><strong>♥ Sponsor on GitHub</strong></a> ·
     <a href="https://github.com/Parbindersran"><strong>👤 Developer Profile</strong></a>
   </p>
 </div>
@@ -81,4 +85,4 @@ Add this single URL in **AltStore** or **SideStore** (`Sources → +`) to get **
 https://raw.githubusercontent.com/Parbindersran/Apps/main/apps.json
 ```
 
-> ⭐ If you find any of these apps useful, leaving a **Star** on [`Parbindersran/Apps`](https://github.com/Parbindersran/Apps/stargazers) helps support future releases!
+> ⭐ If you find any of these apps useful, leaving a **Star** on [`Parbindersran/Apps`](https://github.com/Parbindersran/Apps/stargazers) or supporting via [**GitHub Sponsors ♥**](https://github.com/sponsors/Parbindersran) helps fund official Google Play &amp; Apple App Store publishing (`$124` goal — `$2 / $5 / $15` tiers or `$1–$500` custom, with public name or anonymous credit on the [Supporters Wall](https://parbindersran.github.io/Apps/#sponsor-section))!
