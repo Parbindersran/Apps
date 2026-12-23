@@ -33,8 +33,8 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>v1.1.1 (iOS / iPadOS)</code> · Android Phase 2</h3>
-      <p>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 threads), Unlimited MB toggle, Background Media &amp; <code>.m3u8</code> Merger, BitTorrent Client, Shield Blocker Browser, 5-Style Music &amp; Video Player, Direct Files/Folders + Zip/Extract, Liquid Glass + OLED Black UI, 8 App Icons.</p>
+      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>v1.7.5 (iOS / iPadOS)</code> · <code>v1.7.0 (Android .apk)</code></h3>
+      <p>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 threads), BitTorrent Client, Shield 2.0 Browser with 2-Row Start Page &amp; Smart Video/Music Grabber, YouTube Mini-Player Floating PiP, Media Thumbnails, and Liquid Glass Studio Players with 3-Dot Switcher &amp; 4 Reactive Audio Visualizers.</p>
       <p>
         <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="DownMergr Pro Downloads" /></a>
         <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers"><img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" /></a>
@@ -72,7 +72,7 @@
 
 | App / Milestone | Target Platform | Status |
 | --- | --- | --- |
-| **DownMergr Pro (Android)** | Android (`API 29+`) | Planned (`Phase 2`) — Native Kotlin + Jetpack Compose `.apk` |
+| **DownMergr Pro (Android)** | Android (`API 24+`) | Released (`v1.7.0`) — Native Kotlin + Jetpack Compose `.apk` |
 | **Upcoming Utilities** | iOS / iPadOS &amp; Android | Automatically published here + added to `apps.json` on release |
 
 ---
