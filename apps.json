@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "15",
+          "date": "2026-12-24",
+          "localizedDescription": "v1.8.0: Native YouTube Background & System PiP, Standing Vertical 10-Band EQ, Pro Video Gestures & Configurable HUD Timeout, Liquid Glass On/Off Toggle, System-Adaptive Notification Blending, Download Save Auto-Sort by Type or Single Folder, Close-All Web Tabs, Distinct Media vs. Files Views, & Active-Only Average Speed Stats.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.8.0/DownMergrPro-v1.8.0.ipa",
+          "size": 71845539,
+          "sha256": "6d8ec5d78d2a990106bb098b94b30979601f81c324c27596428e1d35add86784",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.6",
           "buildVersion": "14",
           "date": "2026-12-24",
