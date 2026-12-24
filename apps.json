@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "1.7.6",
+          "buildVersion": "14",
+          "date": "2026-12-24",
+          "localizedDescription": "v1.7.6: YouTube SPA resolver & Mini-Player PiP, grouped Media Grabber cards, Downloads-only Add button, redesigned Liquid Glass Media tab, Cover-Adaptive Music Player with 8 visualizers & 3-dot tap switcher, movable Corner Video PiP, interactive Download Widget, faster Torrents with inline files, attentive Keep-Alive info, and Developer Support.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v1.7.6/DownMergrPro-v1.7.6.ipa",
+          "size": 71717812,
+          "sha256": "30b2da1320b0056011c6ea031da4e551034135cf2d4b620b85902cc1a439aab9",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.5",
           "buildVersion": "13",
           "date": "2026-12-23",

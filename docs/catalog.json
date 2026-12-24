@@ -13,13 +13,13 @@
       "feedbackURL": "https://parbindersran.github.io/DownMergrPro-Releases/feedback.html",
       "repo": "Parbindersran/DownMergrPro-Releases",
       "platforms": [
-        { "name": "iOS / iPadOS", "version": "v1.7.5", "status": "Released (.ipa)" },
+        { "name": "iOS / iPadOS", "version": "v1.7.6", "status": "Released (.ipa)" },
         { "name": "Android", "version": "v1.7.0", "status": "Released (.apk)" }
       ],
       "highlights": [
-        "Wi-Fi + Cellular Boost speed merging (8-256 threads), BitTorrent & Auto Threads",
-        "Smart Video & Music Grabber, 2-Row Start Page, YouTube Mini-Player PiP & Shield 2.0",
-        "Liquid Glass Studio Players with 3-Dot Switcher, Media Thumbnails & 4 Reactive Visualizers"
+        "Wi-Fi + Cellular Boost (8-256 threads), Fast Torrents with Inline Files & Interactive Widget",
+        "YouTube SPA Resolver & Mini-Player PiP, Grouped Grabber Cards & Corner Video PiP",
+        "App-Wide Liquid Glass, Cover-Adaptive Music Player (8 Visualizers) & Cleaned Media Tab"
       ]
     },
     {
