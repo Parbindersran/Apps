@@ -13,13 +13,13 @@
       "feedbackURL": "https://parbindersran.github.io/DownMergrPro-Releases/feedback.html",
       "repo": "Parbindersran/DownMergrPro-Releases",
       "platforms": [
-        { "name": "iOS / iPadOS", "version": "v1.8.0", "status": "Released (.ipa)" },
+        { "name": "iOS / iPadOS", "version": "v1.9.0", "status": "Released (.ipa)" },
         { "name": "Android", "version": "v1.7.0", "status": "Released (.apk)" }
       ],
       "highlights": [
-        "Native YouTube Background Audio, Instant Mini-Player System PiP & Auto-PiP on Swipe Home",
-        "Standing Vertical 10-Band EQ, Pro Video Gestures, HUD Timeout Picker & Liquid Glass Toggle",
-        "Auto-Sort Downloads by Type, Easy Web Tab Close-All, Distinct Media/Files & Active-Only Avg Speed"
+        "Stealth Mono Default Icon, OLED Black Liquid Glass Toggle & Auto-Measured Bottom Tab-Bar Clearance",
+        "YouTube In-Video Overlay PiP + Lock-Screen/Mini-Player Controls, MIT hBlock Adblocker (Error 6 Fixed) & Shield Stats",
+        "WinRAR Zip/Extract Dialog, 44pt+ Video Player UI, Accurate Dual-Route Bars & Theme-Adaptive Notifications (Detailed/Minimized)"
       ]
     },
     {
