@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "17",
+          "date": "2026-12-25",
+          "localizedDescription": "v2.0.0: 120Hz ProMotion smoothness, docked viewport clipping (zero under-tab scrolling), buffer-free web video playback & top-left PiP pills, Quantum Collider & Dual Highway speed merge animations, dual-wave card sparklines, QR scanner + Wi-Fi QR, ZIP peek & selective extraction, SHA-256/MD5 verifier, richer Dynamic Island ring + Pause/Resume, and Follow on X (@parbindersran).",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.0.0/DownMergrPro-v2.0.0.ipa",
+          "size": 74627880,
+          "sha256": "c42e9fc54a600e8a3e7c0d25a8220c9c70698bf35909e2fc2bce89e32bf43d02",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.9.0",
           "buildVersion": "16",
           "date": "2026-12-25",

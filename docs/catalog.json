@@ -13,13 +13,13 @@
       "feedbackURL": "https://parbindersran.github.io/DownMergrPro-Releases/feedback.html",
       "repo": "Parbindersran/DownMergrPro-Releases",
       "platforms": [
-        { "name": "iOS / iPadOS", "version": "v1.9.0", "status": "Released (.ipa)" },
+        { "name": "iOS / iPadOS", "version": "v2.0.0", "status": "Released (.ipa)" },
         { "name": "Android", "version": "v1.7.0", "status": "Released (.apk)" }
       ],
       "highlights": [
-        "Stealth Mono Default Icon, OLED Black Liquid Glass Toggle & Auto-Measured Bottom Tab-Bar Clearance",
-        "Web Video Overlay PiP + Lock-Screen/Mini-Player Controls, MIT hBlock Adblocker (Error 6 Fixed) & Shield Stats",
-        "Live Archive Zip/Extract Dialog, 44pt+ Video Player UI, Accurate Dual-Route Bars & Theme-Adaptive Notifications (Detailed/Minimized)"
+        "120Hz ProMotion smoothness, docked viewport clipping & buffer-free web video + top-left PiP pills",
+        "Quantum Collider & Dual Highway merge animations, dual-wave sparklines & richer Dynamic Island",
+        "Camera QR scanner + Wi-Fi QR, ZIP Peek selective extract, SHA-256/MD5 verifier & @parbindersran on X"
       ]
     },
     {

@@ -16,6 +16,7 @@
   <p>
     <a href="https://parbindersran.github.io/Apps/"><strong>🌐 Browse All Apps Portal</strong></a> ·
     <a href="https://raw.githubusercontent.com/Parbindersran/Apps/main/apps.json"><strong>⚡ Unified AltStore / SideStore JSON</strong></a> ·
+    <a href="https://x.com/parbindersran"><strong>𝕏 Follow @parbindersran</strong></a> ·
     <a href="https://github.com/sponsors/Parbindersran"><strong>♥ Sponsor on GitHub</strong></a> ·
     <a href="https://github.com/Parbindersran"><strong>👤 Developer Profile</strong></a>
   </p>
@@ -33,8 +34,8 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>v1.9.0 (iOS / iPadOS)</code> · <code>v1.7.0 (Android .apk)</code></h3>
-      <p>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 threads), Stealth Mono primary icon, Web Video Floating Overlay PiP &amp; Lock-Screen controls, MIT hBlock + StevenBlack Adblocker with Shield Stats, Live Archive Zip/Extract dialog, Accessible 44pt+ Video Player, Cumulative Dual-Route Progress Bars, and Theme-Adaptive Notifications &amp; Widgets.</p>
+      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>v2.0.0 (iOS / iPadOS)</code> · <code>v1.7.0 (Android .apk)</code></h3>
+      <p>120Hz ProMotion smoothness, docked viewport clipping, buffer-free web video &amp; top-left PiP pills, Quantum Collider &amp; Dual Highway merge animations, dual-wave card sparklines, QR scanner &amp; Wi-Fi QR, ZIP peek + SHA-256/MD5 verifier, &amp; Stealth Mono OLED Liquid Glass UI.</p>
       <p>
         <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="DownMergr Pro Downloads" /></a>
         <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers"><img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" /></a>
