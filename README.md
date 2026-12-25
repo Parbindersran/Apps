@@ -34,7 +34,7 @@
     </td>
     <td>
       <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>v1.9.0 (iOS / iPadOS)</code> · <code>v1.7.0 (Android .apk)</code></h3>
-      <p>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 threads), Stealth Mono primary icon, YouTube Floating Overlay PiP &amp; Lock-Screen controls, MIT hBlock + StevenBlack Adblocker with Shield Stats, WinRAR Zip/Extract dialog, Accessible 44pt+ Video Player, Cumulative Dual-Route Progress Bars, and Theme-Adaptive Notifications &amp; Widgets.</p>
+      <p>Dual-Route Wi-Fi + Cellular Boost Downloader (8–256 threads), Stealth Mono primary icon, Web Video Floating Overlay PiP &amp; Lock-Screen controls, MIT hBlock + StevenBlack Adblocker with Shield Stats, Live Archive Zip/Extract dialog, Accessible 44pt+ Video Player, Cumulative Dual-Route Progress Bars, and Theme-Adaptive Notifications &amp; Widgets.</p>
       <p>
         <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="DownMergr Pro Downloads" /></a>
         <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers"><img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" /></a>
