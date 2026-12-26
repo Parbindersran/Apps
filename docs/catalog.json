@@ -14,7 +14,7 @@
       "repo": "Parbindersran/DownMergrPro-Releases",
       "platforms": [
         { "name": "iOS / iPadOS", "version": "v2.1.0", "status": "Released (.ipa)" },
-        { "name": "Android", "version": "v1.7.0", "status": "Released (.apk)" }
+        { "name": "Android", "version": "v2.1.0", "status": "Released (.apk)" }
       ],
       "highlights": [
         "Pro Cinema Video HUD, Cast & AirPlay, +90s Skip Intro, bookmarks, & zero false buffering spinners",
