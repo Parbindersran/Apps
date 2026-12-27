@@ -34,7 +34,7 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>v2.3.0 (iOS / iPadOS &amp; Android)</code></h3>
+      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>iOS v2.3.0 &amp; Android v2.4.0</code></h3>
       <p>4 selectable Mini-Player styles &amp; live <code>.lrc</code> lyrics ticker, Video Up Next queue &amp; Dual Bilingual Subtitles, auto VTT scrub sprites, ReplayGain &amp; Smart Playlists, batch <code>Artist - Title</code> auto-tagger, offline PDF/WebArchive browser save, Reader typography, Tab Groups, Bandwidth Saver &amp; Dark Glass Wi-Fi Transfer Portal.</p>
       <p>
         <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="DownMergr Pro Downloads" /></a>
@@ -73,7 +73,7 @@
 
 | App / Milestone | Target Platform | Status |
 | --- | --- | --- |
-| **DownMergr Pro (Android)** | Android (`API 24+`) | Released (`v2.3.0`) — Native Kotlin + Jetpack Compose `.apk` (1:1 parity) |
+| **DownMergr Pro (Android)** | Android (`API 24+`) | Released (`v2.4.0`) — Native Kotlin + Jetpack Compose `.apk` (Material You, LAN TV Cast, PDF Tools) |
 | **Upcoming Utilities** | iOS / iPadOS &amp; Android | Automatically published here + added to `apps.json` on release |
 
 ---
