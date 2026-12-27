@@ -13,13 +13,13 @@
       "feedbackURL": "https://parbindersran.github.io/DownMergrPro-Releases/feedback.html",
       "repo": "Parbindersran/DownMergrPro-Releases",
       "platforms": [
-        { "name": "iOS / iPadOS", "version": "v2.2.2", "status": "Released (.ipa)" },
+        { "name": "iOS / iPadOS", "version": "v2.3.0", "status": "Released (.ipa)" },
         { "name": "Android", "version": "v2.1.0", "status": "Released (.apk)" }
       ],
       "highlights": [
-        "Centered video frame, 1-tap Mini-Player PiP, live web Next/Back title sync & CarPlay integration",
-        "Sideload-safe iCloud Drive backup (Stats, History, Tabs, Settings), frosted Lock Screen blend & cleaner Settings",
-        "Hybrid Home Paste & Grab bar, Pro Music Tag Editor (.m4a/.mp4 embed & .lrc lyrics) & scrollable Browser tab strip"
+        "4 Mini-Player styles + live .lrc ticker, ReplayGain loudness & Smart Mixes (Most Played / Hi-Res)",
+        "Video Up Next queue tab, Dual Bilingual Subtitles, auto VTT sprites & per-folder playback memory",
+        "Offline PDF/WebArchive browser save, Tab Groups, Bandwidth Saver & Dark Glass Wi-Fi Transfer Portal"
       ]
     },
     {

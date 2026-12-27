@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.3.0",
+          "buildVersion": "22",
+          "date": "2026-12-27",
+          "localizedDescription": "v2.3.0: 4 Mini-Player styles (Settings picker + live preview & .lrc ticker), Video Up Next queue & Dual Subtitles (+2nd Sub) + auto VTT scrub sprites, ReplayGain normalization & Smart Playlists + batch Auto-Tagging, Car/Drive Mode & Music Widget, Browser Offline PDF/WebArchive + Reader typography + Tab Groups + pull-to-refresh, Bandwidth Saver & Top Priority + Torrent filters, recursive Folder Sizes, and Dark Glass drag-and-drop Wi-Fi File Portal.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.3.0/DownMergrPro-v2.3.0.ipa",
+          "size": 75477622,
+          "sha256": "5dee24d66cafbc06a46c1a678d4cfbfab08f0ac6487c17059dce6191158546a6",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.2.2",
           "buildVersion": "21",
           "date": "2026-12-27",
