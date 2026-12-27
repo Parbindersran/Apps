@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.2.2",
+          "buildVersion": "21",
+          "date": "2026-12-27",
+          "localizedDescription": "v2.2.2: Centered video frame lock, direct 1-tap Mini-Player PiP & accurate web Next/Back title sync, sideload-safe iCloud Drive folder backup (Settings, Data Stats, Browser History/Tabs & Media), frosted Lock Screen Live Activity blend toggle, inline Hybrid Paste & Grab bar, Pro Music Tag Editor (.m4a/.mp4 embed & .lrc lyrics), easy-access Browser tab strip & swipe, and CarPlay auto-resume integration.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.2.2/DownMergrPro-v2.2.2.ipa",
+          "size": 75277399,
+          "sha256": "7e0f37b5a8d0142513232514be1249a2c97c42c7aad5efaaa398e5c58a904c0e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.2.1",
           "buildVersion": "20",
           "date": "2026-12-27",

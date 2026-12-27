@@ -13,13 +13,13 @@
       "feedbackURL": "https://parbindersran.github.io/DownMergrPro-Releases/feedback.html",
       "repo": "Parbindersran/DownMergrPro-Releases",
       "platforms": [
-        { "name": "iOS / iPadOS", "version": "v2.1.0", "status": "Released (.ipa)" },
+        { "name": "iOS / iPadOS", "version": "v2.2.2", "status": "Released (.ipa)" },
         { "name": "Android", "version": "v2.1.0", "status": "Released (.apk)" }
       ],
       "highlights": [
-        "Pro Cinema Video HUD, Cast & AirPlay, +90s Skip Intro, bookmarks, & zero false buffering spinners",
-        "Buffer-free web video + upgraded BG Mini-Player/Lock Screen, dedicated Pop-up button, & player exclusivity",
-        "Instant-start torrents, instant 100% finish, collapsible Home Speeds, PDF/Image viewer, duplicate scanner & System-blended Live Activities"
+        "Centered video frame, 1-tap Mini-Player PiP, live web Next/Back title sync & CarPlay integration",
+        "Sideload-safe iCloud Drive backup (Stats, History, Tabs, Settings), frosted Lock Screen blend & cleaner Settings",
+        "Hybrid Home Paste & Grab bar, Pro Music Tag Editor (.m4a/.mp4 embed & .lrc lyrics) & scrollable Browser tab strip"
       ]
     },
     {
