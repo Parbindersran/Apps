@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.2.0",
+          "buildVersion": "19",
+          "date": "2026-12-27",
+          "localizedDescription": "v2.2.0: Spatial Multichannel 3D Audio, reliable tap/double-tap Video HUD Stop/Cancel & playback speed crash fix, pure-Swift on-device stream & link resolver with adaptive A/V pass-through muxing, custom saveable 10-band EQ + PCM waveform + Turntable Vinyl + Car/Drive Mode, Corner PiP size/mute & Mini-Player Up Next, inline sparkline toggle (off by default), and refreshed Settings Hero + Accent Swatches.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.2.0/DownMergrPro-v2.2.0.ipa",
+          "size": 75076682,
+          "sha256": "56fac69dedaf2208c77abe598ea9e6a68a20d09eea70d3a77f893d5b57e45eb1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "18",
           "date": "2026-12-26",
