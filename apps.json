@@ -24,6 +24,16 @@
       ],
       "versions": [
         {
+          "version": "2.4.1",
+          "buildVersion": "24",
+          "date": "2026-12-29",
+          "localizedDescription": "v2.4.1 (Build 24 — iOS 16+): Universal TrollStore iOS 16/17 + AltStore/SideStore build, native iOS System Files access & Open-In support, Mini-Player full stop (×), Auto-Sleep/Close on Download Completion, Browser Cookie/Referer/UA headers & Re-Grab Link recovery, auto-updating public BitTorrent trackers, 5-second Dual-Route Speed Benchmark, On-Device Media Toolbox (.m4a extract & clip trim), MP4/MOV Chapter markers + Smart Skip Intro/Outro, and true overlapping Audio Crossfade & Gapless playback.",
+          "downloadURL": "https://github.com/Parbindersran/DownMergrPro-Releases/releases/download/v2.4.1/DownMergrPro-v2.4.1.ipa",
+          "size": 45426766,
+          "sha256": "578a9d57cc98ec6bda1b9c456e95c47a669d8c38ce06a7ca528432e991113d04",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.3.0",
           "buildVersion": "22",
           "date": "2026-12-27",

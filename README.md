@@ -34,8 +34,8 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>iOS v2.3.0 &amp; Android v2.4.0</code></h3>
-      <p>4 selectable Mini-Player styles &amp; live <code>.lrc</code> lyrics ticker, Video Up Next queue &amp; Dual Bilingual Subtitles, auto VTT scrub sprites, ReplayGain &amp; Smart Playlists, batch <code>Artist - Title</code> auto-tagger, offline PDF/WebArchive browser save, Reader typography, Tab Groups, Bandwidth Saver &amp; Dark Glass Wi-Fi Transfer Portal.</p>
+      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>iOS v2.4.1 &amp; Android v2.4.0</code></h3>
+      <p>iOS 16+ TrollStore &amp; Sideload IPA, native System Files access &amp; Open-In, Auto-Sleep/Close on Finish, Browser Auth Headers &amp; Link Recovery, Auto Public Trackers, 5s Speed Benchmark, On-Device Media Toolbox (.m4a/Trim), Video Chapters + Smart Intro Skip &amp; True Audio Crossfade/Gapless.</p>
       <p>
         <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="DownMergr Pro Downloads" /></a>
         <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers"><img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" /></a>
