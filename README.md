@@ -65,6 +65,24 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="96" align="center">
+      <img src="https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/assets/app-icon.png" width="76" height="76" alt="HiRes Stream Player Icon" />
+    </td>
+    <td>
+      <h3><a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">HiRes Stream Player</a> — <code>iOS v1.0.0 (Unsigned IPA)</code></h3>
+      <p>Lossless FLAC/ALAC/WAV audio &amp; 4K MP4/MKV video streaming player (unofficial Telegram client) with Liquid Glass UI, 4 themes, Liquid Glass On/Off toggle, 8 app icons (4 Dark + 4 Simple), scoped search &amp; 9 sort options, per-channel enable/disable, Wi-Fi/Mobile data stats, EQ/DAC info, Lyrics, Subtitles &amp; Face ID lock.</p>
+      <p>
+        <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/"><img src="https://img.shields.io/github/downloads/Parbindersran/HiResStreamPlayer-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="HiRes Stream Player Downloads" /></a>
+        <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers"><img src="https://img.shields.io/github/stars/Parbindersran/HiResStreamPlayer-Releases?style=flat-square&color=F59E0B&label=Stars" alt="HiRes Stream Player Stars" /></a>
+      </p>
+      <p>
+        <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/"><strong>🌐 App Page &amp; Downloads</strong></a> ·
+        <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a> ·
+        <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases"><strong>📦 Release Repo</strong></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
