@@ -13,13 +13,13 @@
       "feedbackURL": "https://parbindersran.github.io/DownMergrPro-Releases/feedback.html",
       "repo": "Parbindersran/DownMergrPro-Releases",
       "platforms": [
-        { "name": "iOS / iPadOS", "version": "v2.4.1", "status": "Released (.ipa)" },
-        { "name": "Android", "version": "v2.4.0", "status": "Released (.apk)" }
+        { "name": "iOS / iPadOS", "version": "v2.5.8", "status": "Released (.ipa)" },
+        { "name": "Android", "version": "v2.5.0", "status": "Released (.apk)" }
       ],
       "highlights": [
-        "iOS 16+ TrollStore & Sideload IPA, Native System Files picker/Open-In & Auto-Sleep/Close on Done",
-        "Browser Auth Headers + Link Recovery, Auto Public Trackers & 5-Second Dual-Route Speed Benchmark",
-        "On-Device Media Toolbox (.m4a extract/trim), Video Chapters + Smart Skip Intro & True Crossfade/Gapless"
+        "Always-on background YouTube (Approach A/B/C), local Video PiP & zero-stop AVAudioSession",
+        "Streaming ZIP/RAR/7z/TAR Archive Engine (ZIP64 crash fixes) & AES-256 Stealth Vault",
+        "Wi-Fi LAN Beam, Dual-Route Boost (8–256 threads), Media Toolbox & True Audio Crossfade"
       ]
     },
     {

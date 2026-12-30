@@ -34,8 +34,8 @@
       <img src="https://raw.githubusercontent.com/Parbindersran/DownMergrPro-Releases/main/assets/app-icon.png" width="76" height="76" alt="DownMergr Pro Icon" />
     </td>
     <td>
-      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>iOS v2.4.1 &amp; Android v2.4.0</code></h3>
-      <p>iOS 16+ TrollStore &amp; Sideload IPA, native System Files access &amp; Open-In, Auto-Sleep/Close on Finish, Browser Auth Headers &amp; Link Recovery, Auto Public Trackers, 5s Speed Benchmark, On-Device Media Toolbox (.m4a/Trim), Video Chapters + Smart Intro Skip &amp; True Audio Crossfade/Gapless.</p>
+      <h3><a href="https://parbindersran.github.io/DownMergrPro-Releases/">DownMergr Pro</a> — <code>iOS v2.5.8 &amp; Android v2.5.0</code></h3>
+      <p>iOS 16+ TrollStore &amp; Sideload IPA, always-on background YouTube (tab switch, minimize &amp; lock), local Video &amp; Corner Window PiP, constant-memory streaming ZIP/RAR/7z Archive Engine, AES-256 Stealth Vault, Wi-Fi LAN Beam, Dual-Route Boost (8–256 threads), Media Toolbox &amp; True Crossfade/Gapless.</p>
       <p>
         <a href="https://parbindersran.github.io/DownMergrPro-Releases/"><img src="https://img.shields.io/github/downloads/Parbindersran/DownMergrPro-Releases/total?style=flat-square&color=0EA5E9&label=Downloads" alt="DownMergr Pro Downloads" /></a>
         <a href="https://github.com/Parbindersran/DownMergrPro-Releases/stargazers"><img src="https://img.shields.io/github/stars/Parbindersran/DownMergrPro-Releases?style=flat-square&color=F59E0B&label=Stars" alt="DownMergr Pro Stars" /></a>
@@ -91,7 +91,7 @@
 
 | App / Milestone | Target Platform | Status |
 | --- | --- | --- |
-| **DownMergr Pro (Android)** | Android (`API 24+`) | Released (`v2.4.0`) — Native Kotlin + Jetpack Compose `.apk` (Material You, LAN TV Cast, PDF Tools) |
+| **DownMergr Pro (Android)** | Android (`API 24+`) | Released (`v2.5.0`) — Native Kotlin + Jetpack Compose `.apk` (Stealth Vault, NAS/WebDAV, DLNA TV Cast, LAN Beam) |
 | **Upcoming Utilities** | iOS / iPadOS &amp; Android | Automatically published here + added to `apps.json` on release |
 
 ---
