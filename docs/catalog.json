@@ -49,12 +49,12 @@
       "feedbackURL": "https://parbindersran.github.io/HiResStreamPlayer-Releases/feedback.html",
       "repo": "Parbindersran/HiResStreamPlayer-Releases",
       "platforms": [
-        { "name": "iOS / iPadOS", "version": "v1.0.0", "status": "Unsigned IPA" }
+        { "name": "iOS / iPadOS", "version": "v1.5.0", "status": "Unsigned IPA" }
       ],
       "highlights": [
-        "Lossless FLAC/ALAC/WAV/MP3 & 4K MP4/MKV controls, Lyrics, Subtitles & 5-Band EQ/DAC info",
-        "4 App Themes, Liquid Glass On/Off toggle, 8 App Icons (4 Dark + 4 Simple) & Face ID lock",
-        "Scoped Search, 9 Sort options, Enable/Disable Channels & Wi-Fi/Mobile Data Stats (Day/Week/Month/Year)"
+        "Live TDLib 1.8.71 login (Phone/OTP/QR/2FA, ~240 countries) + top-right Online/Offline mode toggle",
+        "Native Files folder picker (Audio/Video), DownMergr Pro Mini-Player swipes, real PiP & 10 languages",
+        "OLED Black + 6 tab bar styles, 8 App Icons, Custom Playlists, Duplicate Finder & Face ID lock"
       ]
     }
   ]
